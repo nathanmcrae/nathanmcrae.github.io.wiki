@@ -47,6 +47,7 @@ Associate of Applied Science, Information Technology, GPA: 3.2/4.0, (June, 2010)
 * Hardware
 * Software
 * Programming
+
 #RELEVANT EXPERIENCE:
 
 ###Technical Support:
@@ -58,6 +59,7 @@ City Hall, (May, 2010)
 * Installing OS
 * Setting up networks at local pools
 * Disassemble and reassemble laptops and desktop computers
+
 #WORK EXPERIENCE:
 
 ###Dietary Aide Royal Park Health and Rehab
