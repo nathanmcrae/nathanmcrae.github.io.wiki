@@ -4,7 +4,7 @@
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-6nWHlynUco" frameborder="0" allowfullscreen></iframe>
 
-[Happy Wheels highlights 76]
+[Happy Wheels highlights 76](https://www.youtube.com/watch?v=irQHwb7e3m4)
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/irQHwb7e3m4" frameborder="0" allowfullscreen></iframe>
 
