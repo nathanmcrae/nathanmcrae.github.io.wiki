@@ -22,15 +22,15 @@
 
 
 ## Audio
-*Bon Jovi 1
+[Bon Jovi Livin' on a Prayer](https://soundcloud.com/poprocks-1/livin-on-a-prayer-bon-jovi)
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/16737972&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
-*Bon Jovi 2
+[Bon Jovi You give love a bad name] (https://soundcloud.com/hannahmiley/bon-jovi-you-give-love-a-bad)
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/28016223&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
-*Styx 1
+[Styx Renegade](https://soundcloud.com/bence560/styx-renegade)
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/5667226&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
-*Cascada 1
+[Cascada Everytime we touch](https://soundcloud.com/bummiecass/every-time-we-touch-cascada)
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/49760034&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
-*Cascada 2
+[Cascada Bad Boy](https://soundcloud.com/j-lia-antoniol/bad-boy-cascada)
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/63440271&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
 ## Pictures
 
