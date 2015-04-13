@@ -28,7 +28,7 @@ To obtain an internship to be a technical specialist.
 
 ###Hardware
 
-Servers (Compaq, IBM, HP, Gateway)
+* Servers (Compaq, IBM, HP, Gateway)
 Building custom PC's and hub
 #EDUCATION:
 
