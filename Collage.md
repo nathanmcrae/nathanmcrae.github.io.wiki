@@ -30,4 +30,7 @@
 ## Pictures
 
 * ![](https://s-media-cache-ak0.pinimg.com/originals/3d/cd/aa/3dcdaa2bdde6f18462c32716b4e15033.jpg)
-*
+* ![](http://www.kusuyama.jp/wp-content/uploads/2013/10/kendo.jpg)
+* ![](http://www.radpour.com/images/stories/kendo.jpg)
+* ![](http://jaydata.org/Themes/Bootstrap/Styles/img/logo_kendoui_solo.png)
+* ![](http://fc08.deviantart.net/fs70/f/2011/232/9/3/torneo_kendo_by_martinorona-d479eis.jpg)
