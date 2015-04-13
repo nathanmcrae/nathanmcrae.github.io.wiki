@@ -3,6 +3,8 @@
 
 Hello my name is Nathan McRae, and I'm a student at Eastern Washington University. I'm currently a Senior trying to graduate with a Bachelor's degree in the spring. My Major is Information Technology. I have completed a Japanese minor while completing the general requirments needed to graduate. All i am missing is to complete 300 hours of an internship to complete my degree. My hobbies include computers, puzzles, and kendo. I joined kendo about five years ago and am currently Shodan (first degree black belt). I work as a Dietary Aide at a nusing home. I've been there for over eight years.
 
+***
+
 # Nathan McRae
 
 ## Spokane, WA 99208
