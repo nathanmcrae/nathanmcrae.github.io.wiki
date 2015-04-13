@@ -7,24 +7,24 @@ Hello my name is Nathan McRae, and I'm a student at Eastern Washington Universit
 
 # Nathan McRae
 
-## Spokane, WA 99208
+### Spokane, WA 99208
 #OBJECTIVE:
 
 To obtain an internship to be a technical specialist.
 
 #TECHNICAL SKILLS:
 
-#Operating Systems
+###Operating Systems
 
 * Apple
 * iOS
 * Windows (95, 98, 2000, ME, XP, Vista, 7, 8)
 * Novell
 * Familiarity with Linux and Unix
-#Applications
+###Applications
 
 * Microsoft Office Suite (97, 2003, 2007, 2010, 2013)
-#Hardware
+###Hardware
 
 Servers (Compaq, IBM, HP, Gateway)
 Building custom PC's and hub
@@ -35,7 +35,7 @@ Cheney, WA
 
 Bachelor's Degree, Information Technology, GPA: 3.0/4.0, (anticipated June, 2015)
 
-##Spokane Falls Community College
+###Spokane Falls Community College
 Spokane, WA
 
 Associate of Applied Science, Information Technology, GPA: 3.2/4.0, (June, 2010)
@@ -46,7 +46,7 @@ Associate of Applied Science, Information Technology, GPA: 3.2/4.0, (June, 2010)
 * Programming
 #RELEVANT EXPERIENCE:
 
-##Technical Support:
+###Technical Support:
 Spokane, WA
 
 City Hall, (May, 2010)
@@ -57,7 +57,7 @@ City Hall, (May, 2010)
 * Disassemble and reassemble laptops and desktop computers
 #WORK EXPERIENCE:
 
-##Dietary Aide Royal Park Health and Rehab
+###Dietary Aide Royal Park Health and Rehab
 Spokane, WA
 
 (October 2006 to Present)
