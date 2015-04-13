@@ -21,9 +21,11 @@ To obtain an internship to be a technical specialist.
 * Windows (95, 98, 2000, ME, XP, Vista, 7, 8)
 * Novell
 * Familiarity with Linux and Unix
+
 ###Applications
 
 * Microsoft Office Suite (97, 2003, 2007, 2010, 2013)
+
 ###Hardware
 
 Servers (Compaq, IBM, HP, Gateway)
